@@ -13,6 +13,24 @@ make summarize    # runs full pipeline; first run downloads ~250 MB
 
 The first call to `pipeline("summarization", ...)` downloads the model. Plan ~3 minutes for the first run; subsequent runs use cached weights. The full evaluation on 120 articles completes in ~6–8 minutes on CPU after the model is cached.
 
+## What this evaluation runs
+
+This integration applies a **pre-trained encoder–decoder summarization model**, [`sshleifer/distilbart-cnn-6-6`](https://huggingface.co/sshleifer/distilbart-cnn-6-6) (a distilled BART variant fine-tuned on the CNN/DailyMail corpus), to 120 tech / entertainment news articles and scores its abstractive summaries against the editor-authored reference summaries that ship with the dataset. The model id is resolved by `get_summarizer_model_name()` in [`summarize.py`](summarize.py): it returns the value of the `SUMM_MODEL_FOR_CI` environment variable when set (used by the autograder smoke test) and defaults to `sshleifer/distilbart-cnn-6-6` otherwise. The model weights (~250 MB) are downloaded from the Hugging Face Hub on first run and cached locally — **no model file is checked into this repo**.
+
+The evaluation corpus is the M6-curated 120-article subset of the tech / entertainment / digital-culture news pool in `data/tech_news_articles.csv` (1,033 articles total, sourced from [`glnmario/news-qa-summarization`](https://huggingface.co/datasets/glnmario/news-qa-summarization)). Reference summaries for the 120 evaluated articles live in `data/tech_news_summaries_reference.csv`; these are the CNN editor-authored bullet-point summaries from the source dataset and are the ground truth against which ROUGE-1, ROUGE-2, and ROUGE-L F1 are computed (with stemming enabled, via [`rouge-score`](https://pypi.org/project/rouge-score/)). Beam search with `num_beams=4` and `do_sample=False` is used for deterministic generation so a re-run reproduces the same predictions.
+
+## Re-running the evaluation
+
+After `pip install -r requirements.txt`, run:
+
+```bash
+make summarize    # full 120-article evaluation → summary_predictions.csv + summary_metrics.json
+make smoke        # 3-row CI smoke fixture; verifies the pipeline runs end-to-end
+make clean        # remove generated outputs
+```
+
+`make summarize` produces `summary_predictions.csv` (one row per article with reference, prediction, and per-summary ROUGE-1/2/L F1) and `summary_metrics.json` (aggregate ROUGE means plus `n` and `model`). Aggregate ROUGE numbers reported in [`integrated-evaluation-report.md`](integrated-evaluation-report.md) are read from this JSON file.
+
 ## What you will produce
 
 Committed:
