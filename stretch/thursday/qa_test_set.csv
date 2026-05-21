@@ -1,4 +1,21 @@
 qid,article_id,question,gold_answer,gold_evidence_in_article
-EX_01,REPLACE_WITH_ARTICLE_ID_FROM_tech_news_articles_csv,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD_AS_LITERAL_SUBSTRING_OF_ARTICLE,REPLACE_WITH_~1_SENTENCE_FROM_ARTICLE_CONTAINING_THE_ANSWER
-EX_02,REPLACE_WITH_ARTICLE_ID,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD,REPLACE_WITH_EVIDENCE_SENTENCE
-EX_03,REPLACE_WITH_ARTICLE_ID,REPLACE_WITH_YOUR_QUESTION,REPLACE_WITH_GOLD,REPLACE_WITH_EVIDENCE_SENTENCE
+Q01,NEWS_0001,In what year did Roman Polanski plead guilty to having sex with a 13-year-old girl?,1977,"The director pleaded guilty in 1977 to a single count of having unlawful sexual intercourse with a minor, acknowledging he had sex with a 13-year-old girl."
+Q02,NEWS_0001,In which country was Roman Polanski arrested?,Switzerland,Oscar-winning filmmaker Roman Polanski has been arrested in Switzerland on a decades-old arrest warrant.
+Q03,NEWS_0001,Which film did Polanski win an Academy Award for Best Director?,The Pianist,"He declined to appear in person to collect his Academy Award for Best Director for ""The Pianist"" in 2003."
+Q04,NEWS_0001,At whose house did the alleged 1977 incident take place?,Jack Nicholson,Polanski was accused of plying a 13-year-old girl with champagne and a sliver of a quaalude tablet and performing various sex acts during a photo shoot at actor Jack Nicholson's house.
+Q05,NEWS_0001,Which Los Angeles Superior Court judge rejected the request to throw out the charges?,Peter Espinoza,Los Angeles Superior Court Judge Peter Espinoza left the door open to reconsider his ruling.
+Q06,NEWS_0005,What is the name of Mat Kearney's new album?,City of Black & White,"His new album, ""City of Black & White"" (Aware/Columbia), is out Tuesday."
+Q07,NEWS_0005,"Which TV show used Mat Kearney's song ""Breathe In, Breathe Out""?",Grey's Anatomy,"Most notably, ""Grey's Anatomy"" used his song ""Breathe In, Breathe Out."""
+Q08,NEWS_0005,In which city did Mat Kearney write the title track of his new album?,Istanbul,The title track I wrote in Istanbul.
+Q09,NEWS_0020,How much would cancelling the Oscars have cost Los Angeles and the industry?,400 million dollar,"Make that the 400 million dollar question. According to the pundits and bean-counters, that's how much the strike would have cost Los Angeles and the industry."
+Q10,NEWS_0020,Which jeweler did Helen Mirren wear at last year's Oscars?,Chopard,Oscar winner Helen Mirren dazzled in Chopard diamonds last year and gained masses of publicity for the jeweler.
+Q11,NEWS_0020,Which Coen Brothers' film did the New York Film Critics' Circle pick as best picture?,No Country for Old Men,"The prime candidate for a new lease of life at the box office is the Coen Brothers' film, ""No Country for Old Men."""
+Q12,NEWS_0050,In which TV show did Kristin Davis play Charlotte?,Sex and the City,"""Sex and the City"" actress Kristin Davis is the perfect combination of sweet and fierce."
+Q13,NEWS_0050,Which department store is Kristin Davis designing a clothing line for?,Belk,"Davis is the latest celebrity to jump on the clothing label bandwagon, designing a line for Belk department stores."
+Q14,NEWS_0100,Who created a Michael Jackson tribute song within a day of his death?,The Game,The rapper The Game will always remember what he did afterward.
+Q15,NEWS_0100,What is the name of The Game's Michael Jackson tribute song?,Better on the Other Side,"The tune, ""Better on the Other Side,"" isn't available for sale yet."
+Q16,NEWS_0200,Which company is resurrecting Captain America in the new comic series?,Marvel Comics,Captain America is being resurrected by Marvel Comics.
+Q17,NEWS_0200,In what year did Captain America first appear in print?,1941,"Captain America first appeared in 1941, just as the United States entered World War II."
+Q18,NEWS_0300,Which country blocked access to YouTube in response to an online group?,Pakistan,Pakistan on Thursday blocked access to YouTube -- a day after it shut down the social networking site Facebook.
+Q19,NEWS_0400,What is the name of the augmented-reality mobile browser released by SPRXmobile?,Layar,"A company called SPRXmobile released a mobile browser, Layar, that lets people see pieces of this new info-reality through their phone screens."
+Q20,NEWS_0600,What is the military name for the raid against Osama bin Laden?,Operation Neptune Spear,"That distinction belongs to ""Code Word: Geronimo"" which hit bookstores and Amazon.com less than six months after bin Laden's killing -- the first graphic novel to recount Operation Neptune Spear (the military name for the raid)."

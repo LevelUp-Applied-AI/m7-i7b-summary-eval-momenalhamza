@@ -1,0 +1,21 @@
+qid,question,strategy_a_pred,strategy_b_pred,gold_answer,strategy_a_em,strategy_a_f1,strategy_b_em,strategy_b_f1
+Q01,In what year did Roman Polanski plead guilty to having sex with a 13-year-old girl?,1977,1977,1977,1,1.0,1,1.0
+Q02,In which country was Roman Polanski arrested?,Switzerland,Switzerland,Switzerland,1,1.0,1,1.0
+Q03,Which film did Polanski win an Academy Award for Best Director?,Zurich Film Festival,NEW,The Pianist,0,0.0,0,0.0
+Q04,At whose house did the alleged 1977 incident take place?,Jack Nicholson,Roman Polanski,Jack Nicholson,1,1.0,0,0.0
+Q05,Which Los Angeles Superior Court judge rejected the request to throw out the charges?,Peter Espinoza,Roman Polanski,Peter Espinoza,1,1.0,0,0.0
+Q06,What is the name of Mat Kearney's new album?,City of Black & White,City of Black & White,City of Black & White,1,1.0,1,1.0
+Q07,"Which TV show used Mat Kearney's song ""Breathe In, Breathe Out""?",Grey ' s Anatomy,CNN,Grey's Anatomy,0,0.4,0,0.0
+Q08,In which city did Mat Kearney write the title track of his new album?,Istanbul,Columbia,Istanbul,1,1.0,0,0.0
+Q09,How much would cancelling the Oscars have cost Los Angeles and the industry?,between 25 % and 75 %,The writers strike,400 million dollar,0,0.0,0,0.0
+Q10,Which jeweler did Helen Mirren wear at last year's Oscars?,Chopard,celebrity,Chopard,1,1.0,0,0.0
+Q11,Which Coen Brothers' film did the New York Film Critics' Circle pick as best picture?,No Country for Old Men,The prime candidate for a new lease of life,No Country for Old Men,1,1.0,0,0.16666666666666666
+Q12,In which TV show did Kristin Davis play Charlotte?,Sex and the City,Sex and the City,Sex and the City,1,1.0,1,1.0
+Q13,Which department store is Kristin Davis designing a clothing line for?,Belk,Belk,Belk,1,1.0,1,1.0
+Q14,Who created a Michael Jackson tribute song within a day of his death?,The Game,Rapper The Game,The Game,1,1.0,0,0.6666666666666666
+Q15,What is the name of The Game's Michael Jackson tribute song?,""" Better on the Other Side","""Better on the Other Side",Better on the Other Side,1,1.0,1,1.0
+Q16,Which company is resurrecting Captain America in the new comic series?,Marvel Comics,Marvel Comics,Marvel Comics,1,1.0,1,1.0
+Q17,In what year did Captain America first appear in print?,1941,2007,1941,1,1.0,0,0.0
+Q18,Which country blocked access to YouTube in response to an online group?,Pakistan,Pakistan,Pakistan,1,1.0,1,1.0
+Q19,What is the name of the augmented-reality mobile browser released by SPRXmobile?,Layar,Augmented reality,Layar,1,1.0,0,0.0
+Q20,What is the military name for the raid against Osama bin Laden?,Operation Neptune Spear,Code Word: Geronimo,Operation Neptune Spear,1,1.0,0,0.0
